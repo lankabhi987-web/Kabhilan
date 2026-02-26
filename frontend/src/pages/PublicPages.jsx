@@ -1,0 +1,3 @@
+export const Landing = () => <div className="card"><h2>India-compliant wallet prototype</h2><p>AXOPAY enables digital wallet payments, transfers, and merchant-ready flows with strict KYC and admin supervision.</p></div>;
+export const About = () => <div className="card"><h2>About AXOPAY</h2><p>This prototype avoids investment schemes and focuses on compliant payment wallet operations.</p></div>;
+export const Features = () => <div className="card"><h2>Features</h2><ul><li>JWT auth + OTP reset</li><li>KYC-gated withdrawals</li><li>Admin controlled deposits/withdrawals</li><li>Transfer and transaction tracking</li></ul></div>;
